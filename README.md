@@ -1,6 +1,6 @@
 # Number Guessing Game 🐍
 
-This is my first Python project as a 1st-year Electricity student at Ordu University.
+My first project as an electrical engineering student.
 
 ## Features
 - **Error Handling:** Prevents crashes if the user enters a letter instead of a number.
